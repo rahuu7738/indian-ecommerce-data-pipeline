@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+
+# Raw and generated data
+data/raw/
+data/processed/
+
+# Generated database and logs
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+logs/
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+data/*.zip
